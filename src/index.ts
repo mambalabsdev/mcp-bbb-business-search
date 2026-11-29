@@ -214,7 +214,7 @@ server.registerTool(
       "Search the Better Business Bureau directory by business type or business name and place (city and state, or ZIP). Returns one row per business with BBB letter rating, rating score, accreditation, category, phone, street address, service areas, and bbb.org profile link, plus one summary row per search.",
     annotations: {
       title: "Search BBB businesses",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
