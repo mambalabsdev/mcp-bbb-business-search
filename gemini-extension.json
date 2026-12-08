@@ -1,0 +1,25 @@
+{
+  "name": "mcp-bbb-business-search",
+  "version": "1.0.3",
+  "description": "MCP server for BBB Business Search: BBB business listings with ratings, accreditation, and phones.",
+  "mcpServers": {
+    "mcp-bbb-business-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-bbb-business-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
