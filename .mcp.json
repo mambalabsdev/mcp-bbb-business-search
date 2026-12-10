@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-bbb-business-search"
+        "@mambalabsdev/mcp-bbb-business-search@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

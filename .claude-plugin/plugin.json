@@ -1,0 +1,51 @@
+{
+  "name": "mamba-bbb-business-search",
+  "displayName": "BBB Business Search",
+  "version": "1.0.3",
+  "description": "MCP server for BBB Business Search: BBB business listings with ratings, accreditation, and phones.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/bbb-business-search",
+  "repository": "https://github.com/mambalabsdev/mcp-bbb-business-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bbb",
+    "better-business-bureau",
+    "business-leads",
+    "local-business",
+    "ratings",
+    "accreditation",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/bbb-business-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-bbb-business-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-bbb-business-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-bbb-business-search@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
