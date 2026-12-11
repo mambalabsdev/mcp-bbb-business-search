@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs BBB Business Search actor on Apify. BBB busines
 
 Takes business types or names and places and returns one row per business from the BBB directory with its BBB rating, accreditation, category, phone, address, and profile link. Filter by accreditation or minimum rating.
 
+New on 2026-12-11: every row also carries `accepts_quote_requests`, `quote_request_url`, and `distance_from_search_km`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
