@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs BBB Business Search actor on Apify. BBB business listings as rows.
 
+![BBB Business Search output sample](docs/screenshots/bbb-business-search.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
